@@ -73,7 +73,7 @@ Here's a glimpse of my work, showcasing automation, clean code, and a sprinkle o
 ## 📫 Get in Touch
 
 - 💬 DM me on Discord for collaborations and questions regarding the repositories that I've provided.
-- 💬 Username: Alipure
+Username: Alipure
 ---
 
 ## 🎉 Fun Facts
